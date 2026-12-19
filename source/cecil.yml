@@ -15,7 +15,7 @@ languages:
 
 metatags:
   favicon:
-    image: img/communityPicture.png
+    image: img/favicon.png
 
 social:
   twitter:
