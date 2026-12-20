@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <a href="https://www.mozilla.org/fr/about/manifesto/">Le Manifeste Mozilla</a>
+title: Le Manifeste Mozilla
 ---
 ## Introduction
 
