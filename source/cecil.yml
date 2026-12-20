@@ -33,7 +33,7 @@ menus:
       url: "https://blog.mozfr.org"
       foobar: "foobar"
     - id: forum
-      name: "Forums et assistance"
+      name: "Forums"
       url: "https://forums.mozfr.org"
     - id: contribute
       name: "Participer"
