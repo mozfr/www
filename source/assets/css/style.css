@@ -467,8 +467,39 @@ footer section#credits p {
     grid-template-columns: 1fr;
   }
 
+  /* Compact header: logo + button on one row, nav on a single row below */
   header {
-    justify-content: center;
+    position: static;
+    justify-content: space-between;
+    gap: 0.25rem 0.75rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .mozfrtext {
+    font-size: 1.25rem;
+  }
+
+  .getfirefox {
+    padding: 0.35rem 0.8rem;
+    font-size: 0.8rem;
+    box-shadow: none;
+  }
+
+  #nav-main {
+    order: 3;
+    flex: 0 0 100%;
+  }
+
+  #nav-main ul {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  #nav-main ul li a {
+    padding: 0.3rem 0.5rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
   }
 }
 
