@@ -31,10 +31,12 @@ menus:
     - id: news
       name: "Nouvelles"
       url: "https://blog.mozfr.org"
-      foobar: "foobar"
     - id: forum
       name: "Forums"
       url: "https://forums.mozfr.org"
+    - id: planet
+      name: "Planète"
+      url: "https://planète.mozfr.org"
     - id: contribute
       name: "Participer"
       url: "/participer/"
