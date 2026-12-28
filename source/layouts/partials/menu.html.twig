@@ -4,7 +4,7 @@
           <ul>
             {%- for item in menu ~%}
             <li>
-              <a href="{{ url(item.url) }}">{{ item.name }}</a>
+              <a href="{{ url(item.url) }}" data-menu-id="{{ item.id }}">{{ item.name }}</a>
             </li>
             {%- endfor ~%}
           </ul>

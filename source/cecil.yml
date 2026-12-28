@@ -25,9 +25,9 @@ social:
 menus:
   # Navbar menu
   main:
-    # We disable the index link sine we already use the navbar logo for that.
     - id: index
-      enabled: false
+      name: "Accueil"
+      url: "https://www.mozfr.org"
     - id: news
       name: "Nouvelles"
       url: "https://blog.mozfr.org"
@@ -39,10 +39,10 @@ menus:
       url: "https://planete.mozfr.org"
     - id: contribute
       name: "Participer"
-      url: "/participer/"
+      url: "https://www.mozfr.org/participer/"
     - id: about
       name: "À propos"
-      url: "/manifesto/"
+      url: "https://www.mozfr.org/manifesto/"
   communication:
     - id: main-blog
       name: "Blog principal"

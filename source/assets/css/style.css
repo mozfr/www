@@ -198,14 +198,15 @@ header {
   padding: 0.45rem 0.9rem;
   border-radius: 999px;
   color: var(--text);
-  font-weight: 500;
+  font-weight: 400;
   font-size: 0.95rem;
   transition:
     background-color 0.15s,
     color 0.15s;
 }
 
-#nav-main ul li a:hover {
+#nav-main ul li a:hover,
+#nav-main ul li a.active {
   background: var(--accent-soft);
   color: var(--accent);
   text-decoration: none;
