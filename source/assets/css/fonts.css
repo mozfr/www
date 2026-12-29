@@ -194,13 +194,6 @@ explicitly, e.g.
 @font-face {
   font-family: 'Zilla Slab';
   font-style: normal;
-  font-weight: 300;
-  src: url("../fonts/ZillaSlab-Regular.woff2") format('woff2');
-}
-
-@font-face {
-  font-family: 'Zilla Slab';
-  font-style: normal;
   font-weight: 400;
   src: url("../fonts/ZillaSlab-Regular.woff2") format('woff2');
 }
@@ -208,20 +201,6 @@ explicitly, e.g.
 @font-face {
   font-family: 'Zilla Slab';
   font-style: normal;
-  font-weight: 500;
-  src: url("../fonts/ZillaSlab-Regular.woff2") format('woff2');
-}
-
-@font-face {
-  font-family: 'Zilla Slab';
-  font-style: normal;
-  font-weight: 600;
-  src: url("../fonts/ZillaSlab-Regular.woff2") format('woff2');
-}
-
-@font-face {
-  font-family: 'Zilla Slab';
-  font-style: normal;
   font-weight: 700;
-  src: url("../fonts/ZillaSlab-Regular.woff2") format('woff2');
+  src: url("../fonts/ZillaSlab-Bold.woff2") format('woff2');
 }

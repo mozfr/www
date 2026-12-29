@@ -216,7 +216,8 @@ header {
   color: #fff;
   background-color: #15111f;
   padding: 0 10px;
-  font-weight: 700;
+  /* Logo kept in Regular now that headings use the real 700 face. */
+  font-weight: 400;
   font-size: 1.6rem;
   font-family: "Zilla Slab", serif;
   line-height: 1.5;
