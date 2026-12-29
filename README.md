@@ -45,7 +45,7 @@ dossier `source`. Le dossier de sortie se trouve dans `source/_site`.
 Pour les utiliser, vous devez tout d'abord installer
 [NodeJS](https://nodejs.org/fr/download).
 
-Lorsque NodeJS est installé, vous pouvez installer les outils avec:
+Lorsque Node.js est installé, vous pouvez installer les outils avec:
 
 ```
 cd /chemin/vers/mozfr/www
