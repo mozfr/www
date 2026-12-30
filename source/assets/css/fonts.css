@@ -2,6 +2,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
 
+/* Used faces (Regular, Italic, SemiBold, Bold, BoldItalic) are Inter 4.1.
+   Unused weights and variable families still use legacy Inter 3.7 files;
+   their cleanup is intentionally separate. */
+
 @font-face {
   font-family: 'Inter';
   font-style:  normal;
@@ -51,15 +55,15 @@
   font-family: 'Inter';
   font-style:  normal;
   font-weight: 400;
-  src: url("../fonts/Inter-Regular.woff2?v=3.7") format("woff2"),
-       url("../fonts/Inter-Regular.woff?v=3.7") format("woff");
+  src: url("../fonts/Inter-Regular.woff2?v=4.1") format("woff2"),
+       url("../fonts/Inter-Regular.woff?v=4.1") format("woff");
 }
 @font-face {
   font-family: 'Inter';
   font-style:  italic;
   font-weight: 400;
-  src: url("../fonts/Inter-Italic.woff2?v=3.7") format("woff2"),
-       url("../fonts/Inter-Italic.woff?v=3.7") format("woff");
+  src: url("../fonts/Inter-Italic.woff2?v=4.1") format("woff2"),
+       url("../fonts/Inter-Italic.woff?v=4.1") format("woff");
 }
 
 @font-face {
@@ -81,8 +85,8 @@
   font-family: 'Inter';
   font-style:  normal;
   font-weight: 600;
-  src: url("../fonts/Inter-SemiBold.woff2?v=3.7") format("woff2"),
-       url("../fonts/Inter-SemiBold.woff?v=3.7") format("woff");
+  src: url("../fonts/Inter-SemiBold.woff2?v=4.1") format("woff2"),
+       url("../fonts/Inter-SemiBold.woff?v=4.1") format("woff");
 }
 @font-face {
   font-family: 'Inter';
@@ -96,15 +100,15 @@
   font-family: 'Inter';
   font-style:  normal;
   font-weight: 700;
-  src: url("../fonts/Inter-Bold.woff2?v=3.7") format("woff2"),
-       url("../fonts/Inter-Bold.woff?v=3.7") format("woff");
+  src: url("../fonts/Inter-Bold.woff2?v=4.1") format("woff2"),
+       url("../fonts/Inter-Bold.woff?v=4.1") format("woff");
 }
 @font-face {
   font-family: 'Inter';
   font-style:  italic;
   font-weight: 700;
-  src: url("../fonts/Inter-BoldItalic.woff2?v=3.7") format("woff2"),
-       url("../fonts/Inter-BoldItalic.woff?v=3.7") format("woff");
+  src: url("../fonts/Inter-BoldItalic.woff2?v=4.1") format("woff2"),
+       url("../fonts/Inter-BoldItalic.woff?v=4.1") format("woff");
 }
 
 @font-face {
