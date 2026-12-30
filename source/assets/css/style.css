@@ -24,6 +24,8 @@
     #6d1f80 60% 80%,
     #e31c2a 80%
   );
+  --title-gradient: linear-gradient(90deg, #ff4f5e, #6d1f80);
+
   color-scheme: light dark;
 }
 
@@ -39,6 +41,7 @@
     --border: #322c45;
     --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px -8px rgb(0 0 0 / 60%);
     --footer-bg: #0c0a12;
+    --title-gradient: linear-gradient(90deg, #ff6b78, #c98ce6);
   }
 }
 
@@ -83,8 +86,15 @@ h1 {
   letter-spacing: -0.02em;
 }
 
-h1 span {
-  background: linear-gradient(90deg, #ff4f5e, #6d1f80);
+body:not(.home) h1 {
+  background: var(--title-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body.home h1 span {
+  background: var(--title-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
